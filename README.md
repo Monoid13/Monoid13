@@ -1,9 +1,9 @@
-## ䷀ 乾 · 自强不息
-## ䷂ 屯 · 从无到有，创造新世界
-## ䷚ 颐 · 深度思考、终身求知
-## ䷴ 渐 · 长期主义、不断成长
+### ䷀ 乾 · 自强不息
+### ䷂ 屯 · 从无到有，创造新世界
+### ䷚ 颐 · 深度思考、终身求知
+### ䷴ 渐 · 长期主义、不断成长
 
-## 🛠 Languages and Tools
+### 🛠 Languages and Tools
 
 <p align="left">
   <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40"/></a>
